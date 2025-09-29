@@ -1,0 +1,84 @@
+brand,model,material,braking_type,brake_type,drivetrain,price
+giant,scr_2,aluminium,caliper_brake,tektro_tkb177,shimano_claris,16800 
+giant,contend_1,"aluminium,carboon",caliper_brake,shimano_sora,shimano_sora,23800 
+giant,contend_ar_2,"aluminium,carboon",disc_brake,tektro_md_c550_mechanical,shimano_tiagra,30800 
+giant,contend_sl_disc_1,"aluminium,carboon",disc_brake,shimano_105_hydraulic,shimano_105,39800 
+giant,defy_advanced_2,carboon,disc_brake,shimano_105_hydraulic,shimano_105,68800 
+giant,defy_advanced_1,carboon,disc_brake,shimano_105_di2_hydraulic,shimano_105_di2,95800 
+giant,defy_advanced_pro_0,carboon,disc_brake,shimano_ultegra_di2_hydraulic,shimano_ultegra_di2_st_r8170,158000 
+giant,defy_advanced_sl_1,carboon,disc_brake,sram_force_hydraulic,sram_force_axs,208000 
+giant,defy_advanced_sl_0,carboon,disc_brake,sram_red_etap_axs_hydraulic,sram_red_etap_axs,308000 
+giant,tcr_advanced_2_kom_rim,carboon,caliper_brake,shimano_105,shimano_105,49800 
+giant,tcr_advanced_3_kom,carboon,disc_brake,shimano_grx_hydraulic,shimano_grx,49800 
+giant,tcr_advanced_2_kom,carboon,disc_brake,shimano_105_hydraulic,shimano_105,68800 
+giant,tcr_advanced_1_kom,carboon,disc_brake,shimano_105_di2_hydraulic,shimano_105_di2,95800 
+giant,tcr_advanced_pro_disc_1_kom,carboon,disc_brake,sram_rival_etap_axs_hydraulic,sram_rival_etap_axs,138000 
+giant,tcr_advanced_pro_disc_0_kom_di2,carboon,disc_brake,shimano_ultegra_di2_hydraulic,shimano_ultegra_di2_st_r8170,158000 
+giant,tcr_advanced_pro_disc_0_ar,carboon,disc_brake,sram_force_axs_hydraulic,sram_force_axs,158000 
+giant,tcr_advanced_sl_1_axs,carboon,disc_brake,sram_force_etap_hydraulic,sram_force_axs,238000 
+giant,tcr_advanced_sl_0_red,carboon,disc_brake,sram_red_hydraulic,sram_red_axs_hrd_ed_red_e1,338000 
+giant,tcr_advanced_sl_0_da,carboon,disc_brake,shimano_dura-ace_di2_hydraulic,shimano_dura_ace_di2,338000 
+giant,contend_aero_2,"aluminium,carboon",disc_brake,shimano_tiagra_hrd,shimano_tiagra,35800 
+giant,contend_aero_1,"aluminium,carboon",disc_brake,shimano_105_hrd,shimano_105,42800 
+giant,propel_advanced_2,carboon,disc_brake,shimano_105_hydraulic,shimano_105,78800 
+giant,propel_advanced_1,carboon,disc_brake,shimano_105_di2_hydraulic,shimano_105_di2,128000 
+giant,propel_advanced_pro_0_di2,carboon,disc_brake,shimano_ultegra_di2_hydraulic,shimano_ultegra_di2_st_r8170,188000 
+giant,tcr_advanced_sl_team_2024,carboon,disc_brake,shimano_dura_ace,shimano_dura_ace_di2,358000 
+giant,propel_advanced_sl_team_2024,carboon,disc_brake,shimano_dura_ace,shimano_dura_ace_di2,338000 
+giant,propel_advanced_sl_team_2024,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,258000 
+giant,propel_advanced_sl_team_2023,carboon,disc_brake,shimano_dura_ace_di2,shimano_dura_ace_di2,328000 
+giant,propel_advanced_sl_kb,carboon,disc_brake,sram_force_d2_etap_axs,sram_force_d2_etap_axs,238000 
+giant,tcr_advanced_sl_team_2022,carboon,disc_brake,shimano_ultegra_di2,shimano_ultegra_di2,238000 
+merida,scultura_king,"aluminium,carboon",caliper_brake,shimano_tiagra_br_4700,shimano_tiagra_br_4700,23800 
+merida,scultura_92_tw,aluminium,caliper_brake,promax_rc_462,shimano claris r2000,13900 
+merida,scultura_93_new,aluminium,caliper_brake,shimano claris r2000,shimano claris r2000,16500 
+merida,scultura_93,aluminium,caliper_brake,shimano claris r2000,shimano claris r2000,16500 
+merida,scultura_95d,aluminium,disc_brake,shimano br_rs305_rx,shimano fdr3000,23800 
+merida,scultura endurance 300,aluminium,disc_brake,shimano tiagra,shimano tiagra,42800 
+merida,scultura endurance 400,aluminium,disc_brake,shimano_105,shimano_105,49800 
+merida,scultura endurance gr 500,aluminium,disc_brake,shimano grx400,shimano grx400,46000 
+merida,scultura endurance 4000,carboon,disc_brake,shimano_105,shimano_105,65800 
+merida,scultura endurance gr 5000,carboon,disc_brake,shimano grx820,shimano grx820,79800 
+merida,scultura endurance 6000,carboon,disc_brake,shimano_105,shimano_105_di2,96800 
+merida,scultura endurance rival_edition,carboon,disc_brake,sram ed rival etap axs,sram ed rival etap axs,105000 
+merida,scultura endurance gr 8000,carboon,disc_brake,sram force axs,sram force axs,158000 
+merida,scultura endurance 8000,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,138000 
+merida,scultura endurance 9000,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,170000 
+merida,scultura 200,aluminium,disc_brake,promax_dsk_330r,shimano_sora,31800 
+merida,scultura 300,"aluminium,carboon",disc_brake,shimano tiagra,shimano tiagra,42000 
+merida,scultura 400,"aluminium,carboon",disc_brake,shimano_105,shimano_105,48000 
+merida,scultura 4000,carboon,disc_brake,shimano_105,shimano_105,66800 
+merida,scultura 5000,carboon,disc_brake,shimano_105,shimano_105_di2,96800 
+merida,scultura 6000,carboon,disc_brake,shimano_105,shimano_105_di2,110000 
+merida,scultura 7000,carboon,disc_brake,sram rival etap axs,sram rival etap axs,139000 
+merida,scultura 7000 24,carboon,disc_brake,sram rival etap axs,sram rival etap axs,142000 
+merida,scultura 8000,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,145000 
+merida,scultura 9000,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,208000 
+merida,scultura team,carboon,disc_brake,shimano_dura_ace_di2,shimano_dura_ace_di2,298000 
+merida,"scultura 10k",carboon,disc_brake,sram red axs,sram red axs,325000 
+merida,reacto 4000,carboon,disc_brake,shimano_105,shimano_105,74000 
+merida,reacto 5000,carboon,disc_brake,shimano_105,shimano_105_di2,99800 
+merida,reacto 6000,carboon,disc_brake,shimano_105,shimano_105_di2,118000 
+merida,reacto 7000 24,carboon,disc_brake,sram rival etap axs,sram rival etap axs,148000 
+merida,reacto 8000,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,150000 
+merida,reacto 9000,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di3,218000 
+merida,reacto 9000 24,carboon,disc_brake,sram force axs,sram force axs,238000 
+merida,reacto team,carboon,disc_brake,shimano_dura_ace,shimano_dura_ace_di2,308000 
+gusto,cobra evo elite,carboon,disc_brake,shimano_105,shimano_105,49800 
+gusto,cobra evo elite ultra,carboon,disc_brake,shimano_105,shimano_105,59800 
+gusto,ccobra evo sport,carboon,disc_brake,shimano_105,shimano_105_di2,62800 
+gusto,cobra evo sport te,carboon,disc_brake,shimano_105,shimano_105_di2,73800 
+gusto,cobra evo sport legend,carboon,disc_brake,shimano_105,shimano_105_di2,83800 
+gusto,cobra evo pro te,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,89800 
+gusto,cobra evo pro legend,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,99800 
+gusto,duro evo sport,carboon,disc_brake,shimano_105,shimano_105_di2,65800 
+gusto,duro evo sport te,carboon,disc_brake,shimano_105,shimano_105_di2,76800 
+gusto,duro evo sport legend,carboon,disc_brake,shimano_105,shimano_105_di2,86800 
+gusto,duro evo pro te,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,92800 
+gusto,duro evo pro legend,carboon,disc_brake,shimano_ultegra,shimano_ultegra_di2,102800 
+gusto,ranger evo elite ultra sp,carboon,disc_brake,shimano_105,shimano_105,49800 
+gusto,ranger sport,carboon,caliper_brake,shimano_105,shimano_105,36800 
+colnago,v4rs tadej,carboon,disc_brake,shimano dura ace r9270,shimano dura ace r9270 di2 disc,607469 
+colnago,c68 rim brake,carboon,caliper_brake,no,no,244766 
+colnago,v4,carboon,disc_brake,shimano ultegra r8170,shimano ultegra r8170 di2 disc,167054 
+colnago,c68 road ti,"carboon,Titanium",disc_brake,shimano dura ace r9270,shimano dura ace r9270 di2 disc,484209 
